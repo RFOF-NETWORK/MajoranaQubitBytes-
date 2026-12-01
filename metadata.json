@@ -1,0 +1,6 @@
+{
+  "name": "ZON AI Guardian DEX",
+  "description": "Multi-chain Token Launchpad, DEX, and AI Guardian compliance network for ZON Coin with zero-tolerance USK ethical verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
